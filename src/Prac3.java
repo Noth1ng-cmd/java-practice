@@ -9,8 +9,7 @@ public class Prac3 {
 
     System.out.println(num);
 
-
-    System.out.print("Santa does not exit?");
+    System.out.print("Santa does not exist? ");
     boolean yesorno = Boolean.valueOf(scanner.nextLine());
 
     System.out.println("True or false? " + yesorno);
